@@ -30,10 +30,7 @@
 - [Testing](#-testing)
 - [Build & Deploy](#-build--deploy)
   - [Manual](#manual)
-  - [Docker Compose (optional)](#docker-compose-optional)
-- [Troubleshooting](#-troubleshooting)
 - [Roadmap](#-roadmap)
-- [Contributing](#-contributing)
 - [License](#-license)
 - [Contact](#-contact)
 
@@ -233,18 +230,6 @@ npm test
 * Backend JAR + MySQL
 * Frontend `npm run build`
 
-### Docker Compose (optional)
-
-```yaml
-version: "3.9"
-services:
-  db:
-    image: mysql:8
-  backend:
-    build: ./backend
-  frontend:
-    build: ./frontend
-```
 
 ---
 
